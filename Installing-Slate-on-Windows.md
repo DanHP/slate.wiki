@@ -1,4 +1,4 @@
-## Slate installation (Windows)
+### Slate installation (Windows)
 To setup slate in a Windows environment, you will need a few prerequisites.
 
 1. [NodeJS](https://nodejs.org/en/download/) - NodeJS is used for some debugging
@@ -15,7 +15,7 @@ This will consume about *8GB* but is far and away the simplest way.
    features for markdown and html.  MarkdownPad Pro is another good commercial
    alternative.
 
-### Steps
+#### Steps
 1. [NodeJS](https://nodejs.org/en/download/)
     * Download [64-bit MSI](https://nodejs.org/en/download/) (unless your on
     32-bit system)
@@ -39,3 +39,7 @@ This will consume about *8GB* but is far and away the simplest way.
         * Click **New**
         * Variable Name = **http_proxy**
         * Fill in your company proxy in the value field.
+
+### What Now?
+
+The next step is to [learn how to edit `source/index.md` to change the content of your docs](Markdown-Syntax).
