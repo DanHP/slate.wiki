@@ -17,4 +17,4 @@ You can now see the docs at <http://localhost:4567>. And as you edit `source/ind
 
 ### What Now?
 
-The next step is to [learn how to edit `source/index.md` to change the content of your docs](Markdown-Syntax).  If you have install issues, checkout the [Windows Install](wiki/Installing-Slate-on-Windows) section.
+The next step is to [learn how to edit `source/index.md` to change the content of your docs](Markdown-Syntax).  If you have install issues, checkout the [Windows Install](Installing-Slate-on-Windows) section.
