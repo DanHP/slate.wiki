@@ -1,4 +1,4 @@
-dep### Adding Static Content
+### Adding Static Content
 There will be times when you will want to add files to your website outside the control of the **slate** build system.  Files or folders that **slate** does not explicitly control are simply copied over to your sites root directory.
 
 #### Folder Structure
