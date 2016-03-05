@@ -39,7 +39,9 @@ This will consume about *8GB* but is far and away the simplest way.
         * Click **New**
         * Variable Name = **http_proxy**
         * Fill in your company proxy in the value field.
-
+    * Add the ruby gems to your path
+	    * `EXPORT PATH=$PATH:~/bin` 
+        
 ### What Now?
 
 The next step is to [learn how to edit `source/index.md` to change the content of your docs](Markdown-Syntax).
