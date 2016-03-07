@@ -32,9 +32,9 @@ This will consume about *8GB* but is far and away the simplest way.
     * Post Install steps.
         * Launch Cygwin batch file.
         * Launch make your profile bin dir for ruby gems.
-	    * `mkdir ~/bin` 
+            * `mkdir ~/bin` 
         * Add the ruby gems to your path.
-	    * `EXPORT PATH=$PATH:~/bin`
+            * `EXPORT PATH=$PATH:~/bin`
 3. [Atom Editor](https://atom.io/)
     * Download [Windows Installer](https://atom.io/download/windows) and accept
     defaults.
