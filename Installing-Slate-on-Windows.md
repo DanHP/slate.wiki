@@ -29,6 +29,12 @@ This will consume about *8GB* but is far and away the simplest way.
     the word **Install**.
     * Do the same for category **Ruby** and **Devl**.
     * Click **Next** to install.  It will take time and *8GB* of storage.
+    * Post Install steps.
+        * Launch Cygwin batch file.
+        * Launch make your profile bin dir for ruby gems.
+	    * `mkdir ~/bin` 
+        * Add the ruby gems to your path.
+	    * `EXPORT PATH=$PATH:~/bin`
 3. [Atom Editor](https://atom.io/)
     * Download [Windows Installer](https://atom.io/download/windows) and accept
     defaults.
@@ -39,8 +45,6 @@ This will consume about *8GB* but is far and away the simplest way.
         * Click **New**
         * Variable Name = **http_proxy**
         * Fill in your company proxy in the value field.
-    * Add the ruby gems to your path
-	    * `EXPORT PATH=$PATH:~/bin` 
         
 ### What Now?
 
